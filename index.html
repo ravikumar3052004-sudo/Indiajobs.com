@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India jobs .com | Recruitment, Admission, Result</title>
+  <meta name="description" content="India jobs .com par recruitment, admission, result, admit card aur answer key ki educational jankari." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="container header-grid">
+      <div>
+        <p class="eyebrow">Educational Website</p>
+        <h1>India jobs .com</h1>
+        <p class="tagline">Recruitment • Admission • Result • Admit Card • Answer Key</p>
+      </div>
+      <a class="admin-link" href="admin.html">Admin Panel</a>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Primary Navigation">
+    <div class="container nav-links">
+      <a href="#recruitment">Recruitment</a>
+      <a href="#admission">Admission</a>
+      <a href="#result">Result</a>
+      <a href="#admit-card">Admit Card</a>
+      <a href="#answer-key">Answer Key</a>
+      <a href="#upload-guide">Server Upload</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Latest Sarkari & Education Updates</p>
+          <h2>Sabhi naye job, admission aur result ki jankari ek jagah</h2>
+          <p>Is website me admin recruitment ke liye apply process, eligibility, total vacancy, important dates, fees, selection process aur important links sab kuch control kar sakta hai.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#recruitment">Vacancy Dekhein</a>
+            <a class="btn secondary" href="admin.html">Admin Login</a>
+          </div>
+        </div>
+        <div class="notice-card">
+          <h3>Important Notice</h3>
+          <p id="siteNotice">Official notification check karke hi form apply karein. Yeh website sirf educational information ke liye hai.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container stats" aria-label="Website Stats">
+      <div><strong id="totalJobs">0</strong><span>Recruitments</span></div>
+      <div><strong id="totalAdmissions">0</strong><span>Admissions</span></div>
+      <div><strong id="totalResults">0</strong><span>Results</span></div>
+      <div><strong id="totalStates">0</strong><span>States Covered</span></div>
+    </section>
+
+    <section id="recruitment" class="container section-block">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">State Wise Filter</p>
+          <h2>Latest Recruitment / Vacancy</h2>
+        </div>
+        <label class="filter-label" for="stateFilter">State Filter
+          <select id="stateFilter">
+            <option value="All">All State</option>
+          </select>
+        </label>
+      </div>
+      <div id="recruitmentList" class="card-grid"></div>
+    </section>
+
+    <section class="container info-layout">
+      <div id="admission" class="section-block compact">
+        <h2>Admission Updates</h2>
+        <div id="admissionList" class="list-panel"></div>
+      </div>
+      <div id="result" class="section-block compact">
+        <h2>Result Updates</h2>
+        <div id="resultList" class="list-panel"></div>
+      </div>
+    </section>
+
+    <section class="container info-layout">
+      <div id="admit-card" class="section-block compact">
+        <h2>Admit Card</h2>
+        <div id="admitCardList" class="list-panel"></div>
+      </div>
+      <div id="answer-key" class="section-block compact">
+        <h2>Answer Key</h2>
+        <div id="answerKeyList" class="list-panel"></div>
+      </div>
+    </section>
+
+    <section class="container section-block" id="upload-guide">
+      <p class="eyebrow">Deployment Guide</p>
+      <h2>Website ko server par kaise upload karein</h2>
+      <ol class="steps">
+        <li>Hosting provider me cPanel, Hostinger, Netlify, Vercel ya kisi static hosting account me login karein.</li>
+        <li><code>index.html</code>, <code>admin.html</code>, <code>styles.css</code>, <code>app.js</code> aur <code>admin.js</code> files upload karein.</li>
+        <li>cPanel me <strong>public_html</strong> folder ke andar files rakhein. Netlify/Vercel me project folder deploy karein.</li>
+        <li>Domain DNS ko hosting ke nameserver/IP se connect karein.</li>
+        <li>Real production website ke liye admin data ko database aur secure server login se connect karna zaroori hai.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>India jobs .com</h2>
+        <p>Educational website: yahan recruitment, admission, result aur exam updates ki jankari di jaati hai.</p>
+      </div>
+      <div>
+        <h3>Disclaimer</h3>
+        <p>India jobs .com ek educational website hai. Form apply karne se pehle official notification aur official website zaroor verify karein.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
