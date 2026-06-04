@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | India jobs .com</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-page">
+  <header class="top-header">
+    <div class="container header-grid">
+      <div>
+        <p class="eyebrow">Full Control Dashboard</p>
+        <h1>India jobs .com Admin Panel</h1>
+        <p class="tagline">Website content ko add, edit, delete aur publish karein</p>
+      </div>
+      <a class="admin-link" href="index.html">Public Website</a>
+    </div>
+  </header>
+
+  <main class="container admin-shell">
+    <section id="loginPanel" class="section-block login-card">
+      <h2>Admin Login</h2>
+      <p>Default credential: <strong>admin</strong> / <strong>admin123</strong>. Production me ise secure backend se badlein.</p>
+      <form id="loginForm" class="form-grid">
+        <label>Username <input id="username" type="text" required /></label>
+        <label>Password <input id="password" type="password" required /></label>
+        <button class="btn primary" type="submit">Login</button>
+      </form>
+      <p id="loginError" class="error-text" role="alert"></p>
+    </section>
+
+    <section id="dashboardPanel" class="dashboard hidden">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">Admin Dashboard</p>
+          <h2>Content Management</h2>
+        </div>
+        <button id="logoutBtn" class="btn secondary" type="button">Logout</button>
+      </div>
+
+      <section class="section-block">
+        <h3>Website Notice Control</h3>
+        <form id="noticeForm" class="form-grid">
+          <label>Notice Text <textarea id="noticeInput" rows="3"></textarea></label>
+          <button class="btn primary" type="submit">Notice Save Karein</button>
+        </form>
+      </section>
+
+      <section class="section-block">
+        <h3>Recruitment Add / Update</h3>
+        <form id="jobForm" class="form-grid admin-form">
+          <input id="jobId" type="hidden" />
+          <label>Post Name <input id="jobTitle" type="text" required /></label>
+          <label>Department <input id="jobDepartment" type="text" required /></label>
+          <label>State <input id="jobState" type="text" placeholder="Bihar, UP, All India" required /></label>
+          <label>Total Vacancy <input id="jobVacancy" type="number" min="0" required /></label>
+          <label>Start Date <input id="jobStartDate" type="date" required /></label>
+          <label>Last Date <input id="jobLastDate" type="date" required /></label>
+          <label>Application Fee <input id="jobFee" type="text" required /></label>
+          <label>Eligibility <textarea id="jobEligibility" rows="3" required></textarea></label>
+          <label>Selection Process <textarea id="jobSelection" rows="3" required></textarea></label>
+          <label>How to Apply <textarea id="jobApply" rows="4" required></textarea></label>
+          <label>Official Link <input id="jobLink" type="url" required /></label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Recruitment Save</button>
+            <button id="resetJobForm" class="btn secondary" type="button">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block">
+        <h3>Recruitment Records</h3>
+        <div id="adminJobList" class="admin-list"></div>
+      </section>
+
+      <section class="section-block">
+        <h3>Other Updates Add Karein</h3>
+        <form id="updateForm" class="form-grid admin-form">
+          <label>Category
+            <select id="updateCategory">
+              <option value="admissions">Admission</option>
+              <option value="results">Result</option>
+              <option value="admitCards">Admit Card</option>
+              <option value="answerKeys">Answer Key</option>
+            </select>
+          </label>
+          <label>Title <input id="updateTitle" type="text" required /></label>
+          <label>Date <input id="updateDate" type="date" required /></label>
+          <label>Link <input id="updateLink" type="url" required /></label>
+          <button class="btn primary" type="submit">Update Add</button>
+        </form>
+        <div id="adminUpdateList" class="admin-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
